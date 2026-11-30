@@ -1,28 +1,28 @@
-# Bonjour, je suis Mahdi 👋
+# Mahdi Hemdane 👋
 
-## Développeur web full-stack
+## Software Engineer | Ingénieur informatique
 
-Je conçois des applications web utiles, structurées et faciles à maintenir. Je travaille sur des projets front-end et back-end, avec un intérêt particulier pour les interfaces claires, les bases de données et les solutions adaptées aux besoins réels.
+Je suis ingénieur informatique spécialisé dans la conception et le développement de solutions logicielles. J'aime transformer des besoins métier en applications fiables, maintenables et utiles.
+
+Je travaille sur le développement front-end et back-end, la conception d'applications web, le débogage et l'amélioration continue de la qualité du code.
 
 ### Compétences
 
+- **Développement logiciel :** conception, développement, tests et maintenance
 - **Front-end :** HTML, CSS, JavaScript
 - **Back-end :** Python, Django
 - **Outils :** Git, GitHub, VS Code
-- **Méthodes :** conception d'applications, intégration, débogage et amélioration continue
+- **Qualités :** résolution de problèmes, autonomie et travail en équipe
 
-### Projets sélectionnés
+### Projets récents
 
-- [ProjectDjangoFinal](https://github.com/Mahdihemdane/ProjectDjangoFinal) — application web avec Django
-- [Pfa-project](https://github.com/Mahdihemdane/Pfa-project) — projet de fin d'études
-- [projetfrontendpadel](https://github.com/Mahdihemdane/projetfrontendpadel) — interface front-end pour un projet orienté produit
+- [testprojetpfe](https://github.com/Mahdihemdane/testprojetpfe) — projet logiciel récent
+- [projetfrontendpadel](https://github.com/Mahdihemdane/projetfrontendpadel) — projet front-end récent
 
-### Ce que je recherche
+### Objectif professionnel
 
-Je suis ouvert aux opportunités, collaborations et projets qui me permettent de créer des produits web propres, accessibles et utiles, tout en continuant à progresser au contact d'une équipe professionnelle.
+Je suis ouvert aux opportunités et collaborations dans le développement logiciel, au sein d'équipes qui valorisent la qualité technique, l'apprentissage continu et la création de produits utiles.
 
-### Me contacter
+### Contact
 
 - GitHub : [@Mahdihemdane](https://github.com/Mahdihemdane)
-
-Merci de visiter mon profil !
