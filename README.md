@@ -6,18 +6,24 @@ Je suis ingénieur informatique spécialisé dans la conception et le développe
 
 Je travaille sur le développement front-end et back-end, la conception d'applications web, le débogage et l'amélioration continue de la qualité du code.
 
-### Compétences
+### Technologies et outils
 
-- **Développement logiciel :** conception, développement, tests et maintenance
-- **Front-end :** HTML, CSS, JavaScript
-- **Back-end :** Python, Django
-- **Outils :** Git, GitHub, VS Code
+- **Langages :** TypeScript, JavaScript, Python, Java, HTML, CSS
+- **Back-end :** Spring Boot, FastAPI, Django, API REST
+- **Architecture :** microservices, applications web et intégration de services
+- **Data et recherche :** bases de données, Elasticsearch et systèmes d'audit
+- **IA et e-santé :** assistants intelligents, aide au diagnostic et gestion de dossiers médicaux
+- **Sécurité :** Keycloak, authentification et contrôle des accès
+- **Outils :** Git, GitHub, VS Code et environnements de développement modernes
 - **Qualités :** résolution de problèmes, autonomie et travail en équipe
 
-### Projets récents
+### Projets et collaborations
 
-- [testprojetpfe](https://github.com/Mahdihemdane/testprojetpfe) — projet logiciel récent
-- [projetfrontendpadel](https://github.com/Mahdihemdane/projetfrontendpadel) — projet front-end récent
+- [mahdi-builder](https://github.com/Mahdihemdane/mahdi-builder) — plugin multi-agent pour architecturer, construire et vérifier des projets logiciels
+- [mahdi-builder-platform](https://github.com/Mahdihemdane/mahdi-builder-platform) — plateforme logicielle développée avec TypeScript
+- [MedInsight](https://github.com/kchalouah/MedInsight) — plateforme e-santé intelligente basée sur Spring Boot, FastAPI, microservices, Elasticsearch et Keycloak
+- [PDS2026](https://github.com/kchalouah/PDS2026) — projet challenge E-Health MedInsight System
+- [medcore](https://github.com/VVTN-coder/medcore) — projet dans le domaine de la santé numérique
 
 ### Objectif professionnel
 
